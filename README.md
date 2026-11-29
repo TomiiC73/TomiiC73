@@ -19,10 +19,6 @@
 
 <p align="center"><img src="assets/anim/separador-red-neuronal.svg" alt="" width="100%"/></p>
 
-<p align="center">
-  <img src="assets/anim/camina-hacia-el-futuro.svg" alt="Camina hacia el futuro" width="100%"/>
-</p>
-
 ## 🧰 Tech Stack
 
 #### 💻 Lenguajes
