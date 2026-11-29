@@ -19,6 +19,10 @@
 
 <p align="center"><img src="assets/anim/separador-red-neuronal.svg" alt="" width="100%"/></p>
 
+<p align="center">
+  <img src="assets/anim/camina-hacia-el-futuro.svg" alt="Camina hacia el futuro" width="100%"/>
+</p>
+
 ## 🧰 Tech Stack
 
 #### 💻 Lenguajes
@@ -458,9 +462,3 @@
   <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-animate.svg"/>
   <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="Contribuciones de GitHub en 3D" width="100%"/>
 </picture>
-
-<p align="center"><img src="assets/anim/separador-red-neuronal.svg" alt="" width="100%"/></p>
-
-<p align="center">
-  <img src="assets/anim/camina-hacia-el-futuro.svg" alt="Camina hacia el futuro" width="100%"/>
-</p>
