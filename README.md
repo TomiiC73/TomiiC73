@@ -134,6 +134,17 @@
   <img src="assets/badges/jupyter-f37626-aa097d.svg" alt="Jupyter"/>
 </p>
 
+#### 🔬 Visión artificial y PLN
+
+<p>
+  <img src="assets/badges/fiji-2b6cb0.svg" alt="Fiji"/>
+  <img src="assets/badges/imagej-00508f.svg" alt="ImageJ"/>
+  <img src="assets/badges/orange-f7931e.svg" alt="Orange"/>
+  <img src="assets/badges/sbert-ff6f00.svg" alt="SBERT"/>
+  <img src="assets/badges/voyant-tools-5b8c3e.svg" alt="Voyant Tools"/>
+  <img src="assets/badges/antconc-7a3e9d.svg" alt="AntConc"/>
+</p>
+
 > 🔧 Integro modelos de visión por computadora y LLMs locales en sistemas funcionales: detección y segmentación de objetos, extracción de datos estructurados con IA y automatizaciones que toman decisiones a partir de datos en tiempo real.
 
 
