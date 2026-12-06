@@ -310,7 +310,7 @@
 
 <h2>⚙️ Backend, Integraciones y DevOps</h2>
 
-<a href="https://github.com/Shadow987654/TPI-IAEW"><img src="assets/titulos/doctacar-alquiler-de-vehiculos.svg" alt="doctaCar – Alquiler de Vehículos" width="100%"/></a>
+<a href="https://github.com/TomiiC73/Proyectos/tree/main/DoctaCar"><img src="assets/titulos/doctacar-alquiler-de-vehiculos.svg" alt="doctaCar – Alquiler de Vehículos" width="100%"/></a>
 
 <p>Plataforma para <b>reservar autos en varias sucursales</b> sin que un mismo auto quede reservado dos veces: catálogo, registro de clientes, reservas, contratos y panel web.</p>
 
