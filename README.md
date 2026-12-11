@@ -43,6 +43,17 @@
   <img src="assets/badges/hibernate-59666c-bb6029.svg" alt="Hibernate"/>
 </p>
 
+#### 🎨 Frontend
+
+<p>
+  <img src="assets/badges/html-e34f26-b8462a.svg" alt="HTML"/>
+  <img src="assets/badges/css-1572b6-ccdf66.svg" alt="CSS"/>
+  <img src="assets/badges/typescript-3178c6-830fe7.svg" alt="TypeScript"/>
+  <img src="assets/badges/next-js-000000-2fabd4.svg" alt="Next.js"/>
+  <img src="assets/badges/vue-js-4fb883-aad583.svg" alt="Vue.js"/>
+  <img src="assets/badges/angular-dd0031-16c444.svg" alt="Angular"/>
+</p>
+
 #### 🗄️ Bases de datos
 
 <p>
