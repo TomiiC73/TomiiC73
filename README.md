@@ -209,7 +209,7 @@
 
 <br/>
 
-<a href="https://github.com/TomiiC73/Aprendizaje-Automatico"><img src="assets/titulos/agente-de-aprendizaje-por-refuerzo-dinosaurio-de-c.svg" alt="Agente de Aprendizaje por Refuerzo – Dinosaurio de Chrome" width="100%"/></a>
+<a href="https://github.com/TomiiC73/MisProyectos/tree/main/Inteligencia%20Artificial/IA%20-%20Dinosaurio%20con%20aprendizaje%20por%20refuerzo"><img src="assets/titulos/agente-de-aprendizaje-por-refuerzo-dinosaurio-de-c.svg" alt="Agente de Aprendizaje por Refuerzo – Dinosaurio de Chrome" width="100%"/></a>
 
 <p>Un agente que <b>aprende solo a jugar</b> al juego del dinosaurio de Chrome, esquivando cactus y pájaros a partir de recompensas.</p>
 
