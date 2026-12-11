@@ -10,7 +10,7 @@
   <a href="mailto:tomicarrio73@gmail.com?subject=[GitHub]%20Contacto"><img src="assets/badges/e-mail-d14836-3a2578.svg" alt="E-mail"/></a>
   <a href="https://www.linkedin.com/in/tomi-carrio73/"><img src="assets/badges/linkedin-0a66c2-e0fc37.svg" alt="LinkedIn"/></a>
   <a href="https://www.instagram.com/tomi.carrio73/"><img src="assets/badges/instagram-e4405f-4c5ad4.svg" alt="Instagram"/></a>
-  <a href="https://github.com/TomiiC73/Proyectos"><img src="assets/badges/portafolio-181717-6ec810.svg" alt="Portafolio"/></a>
+  <a href="https://github.com/TomiiC73/MisProyectos"><img src="assets/badges/portafolio-181717-6ec810.svg" alt="Portafolio"/></a>
   <br/>
   <img src="https://komarev.com/ghpvc/?username=TomiiC73&label=Visitas&color=1f5c99&style=flat-square" alt="Visitas"/>
 </p>
@@ -185,7 +185,7 @@
 
 <h2>🤖 Inteligencia Artificial</h2>
 
-<a href="https://github.com/TomiiC73/Proyectos/tree/main/IA%20-%20Modelo%20para%20detectar%20objetos%20en%20imagenes"><img src="assets/titulos/deteccion-y-comprension-de-objetos-en-imagenes.svg" alt="Detección y Comprensión de Objetos en Imágenes" width="100%"/></a>
+<a href="https://github.com/TomiiC73/MisProyectos/tree/main/Inteligencia%20Artificial/IA%20-%20Modelo%20para%20detectar%20objetos%20en%20imagenes"><img src="assets/titulos/deteccion-y-comprension-de-objetos-en-imagenes.svg" alt="Detección y Comprensión de Objetos en Imágenes" width="100%"/></a>
 
 <p>Sistema que <b>mira una imagen y la entiende</b>: detecta y segmenta cada objeto, describe la escena en un formato estructurado y responde preguntas sobre ella en lenguaje natural.</p>
 
@@ -226,7 +226,7 @@
 
 <br/>
 
-<a href="https://github.com/TomiiC73/Proyectos/tree/main/Charla%20IA"><img src="assets/titulos/laboratorio-de-prompt-injection.svg" alt="Laboratorio de Prompt Injection" width="100%"/></a>
+<a href="https://github.com/TomiiC73/MisProyectos/tree/main/Inteligencia%20Artificial/Charla%20IA"><img src="assets/titulos/laboratorio-de-prompt-injection.svg" alt="Laboratorio de Prompt Injection" width="100%"/></a>
 
 <p>Simulador de un <b>filtro de candidatos (ATS) con IA</b> que evalúa CVs en PDF con un LLM. Lo usé en una charla para mostrar en vivo cómo instrucciones ocultas en un documento o un correo <b>manipulan la decisión del modelo</b>.</p>
 
@@ -247,7 +247,7 @@
 
 <h2>🔐 Ciberseguridad</h2>
 
-<a href="https://github.com/TomiiC73/Proyectos/tree/main/HackerTech%20-%20UTNFRC"><img src="assets/titulos/hackerbank-autenticacion-fido2-hackertech-utn-frc.svg" alt="HackerBank – Autenticación FIDO2 (Hackertech UTN-FRC)" width="100%"/></a>
+<a href="https://github.com/TomiiC73/MisProyectos/tree/main/Ciberseguridad/HackerTech%20-%20UTNFRC"><img src="assets/titulos/hackerbank-autenticacion-fido2-hackertech-utn-frc.svg" alt="HackerBank – Autenticación FIDO2 (Hackertech UTN-FRC)" width="100%"/></a>
 
 <p>Banco ficticio usado como <b>laboratorio de seguridad</b> en el evento Hackertech de la UTN FRC, con un segundo factor de autenticación moderno basado en <b>passkeys</b>.</p>
 
@@ -268,7 +268,7 @@
 
 <br/>
 
-<a href="https://github.com/TomiiC73/Proyectos/tree/main/EscapeRoomHackerTech%20-%20UTNFRC"><img src="assets/titulos/escape-room-hackertech.svg" alt="Escape Room HackerTech" width="100%"/></a>
+<a href="https://github.com/TomiiC73/MisProyectos/tree/main/Ciberseguridad/EscapeRoomHackerTech%20-%20UTNFRC"><img src="assets/titulos/escape-room-hackertech.svg" alt="Escape Room HackerTech" width="100%"/></a>
 
 <p>Primera versión del banco: un <b>escape room de ciberseguridad</b> donde los participantes tenían que vulnerar un reconocimiento facial sin detección de vida usando una foto.</p>
 
@@ -285,7 +285,7 @@
 
 <br/>
 
-<a href="https://github.com/TomiiC73/Proyectos/tree/main/Banco%20%28Seguridad%29"><img src="assets/titulos/banco-vulnerable-para-practica-de-pentesting.svg" alt="Banco Vulnerable para Práctica de Pentesting" width="100%"/></a>
+<a href="https://github.com/TomiiC73/MisProyectos/tree/main/Ciberseguridad/Banco%20%28Seguridad%29"><img src="assets/titulos/banco-vulnerable-para-practica-de-pentesting.svg" alt="Banco Vulnerable para Práctica de Pentesting" width="100%"/></a>
 
 <p>Sistema bancario web con <b>vulnerabilidades intencionales</b> para practicar hacking ético: un CTF con desafíos y pistas escondidas en un sistema de archivos simulado.</p>
 
@@ -310,7 +310,7 @@
 
 <h2>⚙️ Backend, Integraciones y DevOps</h2>
 
-<a href="https://github.com/TomiiC73/Proyectos/tree/main/DoctaCar"><img src="assets/titulos/doctacar-alquiler-de-vehiculos.svg" alt="doctaCar – Alquiler de Vehículos" width="100%"/></a>
+<a href="https://github.com/TomiiC73/MisProyectos/tree/main/Backend/DoctaCar"><img src="assets/titulos/doctacar-alquiler-de-vehiculos.svg" alt="doctaCar – Alquiler de Vehículos" width="100%"/></a>
 
 <p>Plataforma para <b>reservar autos en varias sucursales</b> sin que un mismo auto quede reservado dos veces: catálogo, registro de clientes, reservas, contratos y panel web.</p>
 
@@ -338,7 +338,7 @@
 
 <br/>
 
-<a href="https://github.com/TomiiC73/Proyectos/tree/main/Proyectos%20n8n/aeropuertos-cierre-rampa-n8n"><img src="assets/titulos/cierre-de-rampa-en-aeropuertos-n8n.svg" alt="Cierre de Rampa en Aeropuertos (n8n)" width="100%"/></a>
+<a href="https://github.com/TomiiC73/MisProyectos/tree/main/Inteligencia%20Artificial/Proyectos%20n8n/aeropuertos-cierre-rampa-n8n"><img src="assets/titulos/cierre-de-rampa-en-aeropuertos-n8n.svg" alt="Cierre de Rampa en Aeropuertos (n8n)" width="100%"/></a>
 
 <p>Automatización que evalúa <b>condiciones meteorológicas y avisos aeronáuticos (NOTAMs)</b>, decide si hay que cerrar la rampa y avisa en paralelo a cada área del aeropuerto.</p>
 
@@ -359,7 +359,7 @@
 
 <br/>
 
-<a href="https://github.com/TomiiC73/Proyectos/tree/main/Proyectos%20n8n/trivia-telegram-n8n"><img src="assets/titulos/trivia-en-vivo-por-telegram-n8n.svg" alt="Trivia en Vivo por Telegram (n8n)" width="100%"/></a>
+<a href="https://github.com/TomiiC73/MisProyectos/tree/main/Inteligencia%20Artificial/Proyectos%20n8n/trivia-telegram-n8n"><img src="assets/titulos/trivia-en-vivo-por-telegram-n8n.svg" alt="Trivia en Vivo por Telegram (n8n)" width="100%"/></a>
 
 <p>Bot de <b>trivia en vivo</b> para charlas: los participantes juegan desde Telegram y un bot de administrador controla la partida y ve las respuestas en tiempo real.</p>
 
@@ -377,7 +377,7 @@
 
 <br/>
 
-<a href="https://github.com/TomiiC73/Proyectos/tree/main/DevOps%20%28Gitlab%20CI-CD%29"><img src="assets/titulos/pipeline-ci-cd-con-seguridad-automatizada.svg" alt="Pipeline CI/CD con Seguridad Automatizada" width="100%"/></a>
+<a href="https://github.com/TomiiC73/MisProyectos/tree/main/DevOps/DevOps%20%28Gitlab%20CI-CD%29"><img src="assets/titulos/pipeline-ci-cd-con-seguridad-automatizada.svg" alt="Pipeline CI/CD con Seguridad Automatizada" width="100%"/></a>
 
 <p>Aplicación de microservicios desplegada con un <b>pipeline de 8 etapas en GitLab</b> que incluye controles de seguridad en cada paso.</p>
 
@@ -400,7 +400,7 @@
 
 <br/>
 
-<a href="https://github.com/TomiiC73/Proyectos/tree/main/DevOps%20%28Docker%29"><img src="assets/titulos/aplicacion-de-microservicios-dockerizada.svg" alt="Aplicación de Microservicios Dockerizada" width="100%"/></a>
+<a href="https://github.com/TomiiC73/MisProyectos/tree/main/DevOps/DevOps%20%28Docker%29"><img src="assets/titulos/aplicacion-de-microservicios-dockerizada.svg" alt="Aplicación de Microservicios Dockerizada" width="100%"/></a>
 
 <p>Aplicación de tareas con <b>arquitectura de microservicios</b> totalmente contenerizada.</p>
 
@@ -420,7 +420,7 @@
 
 <br/>
 
-<a href="https://github.com/TomiiC73/Proyectos/tree/main/Agencias"><img src="assets/titulos/agencias-pruebas-de-manejo-con-microservicios.svg" alt="Agencias – Pruebas de Manejo con Microservicios" width="100%"/></a>
+<a href="https://github.com/TomiiC73/MisProyectos/tree/main/Backend/Agencias"><img src="assets/titulos/agencias-pruebas-de-manejo-con-microservicios.svg" alt="Agencias – Pruebas de Manejo con Microservicios" width="100%"/></a>
 
 <p>Backend para que las agencias de autos <b>gestionen pruebas de manejo</b> de sus vehículos y notifiquen a los interesados.</p>
 
@@ -441,7 +441,7 @@
 
 <br/>
 
-<a href="https://github.com/TomiiC73/Proyectos/tree/main/BonVino"><img src="assets/titulos/bonvino-ranking-de-vinos.svg" alt="BonVino – Ranking de Vinos" width="100%"/></a>
+<a href="https://github.com/TomiiC73/MisProyectos/tree/main/Backend/BonVino"><img src="assets/titulos/bonvino-ranking-de-vinos.svg" alt="BonVino – Ranking de Vinos" width="100%"/></a>
 
 <p>Aplicación web que <b>arma rankings de vinos</b> de bodegas a partir de las reseñas de sommeliers y los exporta a reportes.</p>
 
