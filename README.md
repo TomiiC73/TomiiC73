@@ -104,6 +104,7 @@
   <img src="assets/badges/github-181717-d72abc.svg" alt="GitHub"/>
   <img src="assets/badges/vs-code-007acc-af6c8a.svg" alt="VS Code"/>
   <img src="assets/badges/intellij-000000-6bc3cc.svg" alt="IntelliJ"/>
+  <img src="assets/badges/aws-232f3e-4b318a.svg" alt="AWS"/>
 </p>
 
 #### 📋 Gestión de proyectos
@@ -127,6 +128,7 @@
   <img src="assets/badges/ollama-000000-984a9b.svg" alt="Ollama"/>
   <img src="assets/badges/groq-f55036-a93708.svg" alt="Groq"/>
   <img src="assets/badges/qwen-615ced-f6274a.svg" alt="Qwen"/>
+  <img src="assets/badges/grounding-dino-2b6cb0-de7c49.svg" alt="Grounding DINO"/>
 </p>
 
 #### ⚙️ Automatización
@@ -134,6 +136,7 @@
 <p>
   <img src="assets/badges/n8n-ea4b71-dfc7dd.svg" alt="n8n"/>
   <img src="assets/badges/telegram-bot-api-26a5e4-4a5b16.svg" alt="Telegram Bot API"/>
+  <img src="assets/badges/mcp-1c1c1c-da6604.svg" alt="MCP"/>
 </p>
 
 #### 📊 Datos y experimentación
@@ -143,6 +146,7 @@
   <img src="assets/badges/pandas-150458-d77897.svg" alt="pandas"/>
   <img src="assets/badges/matplotlib-11557c-23a326.svg" alt="Matplotlib"/>
   <img src="assets/badges/jupyter-f37626-aa097d.svg" alt="Jupyter"/>
+  <img src="assets/badges/pyspark-e25a1c-ff496c.svg" alt="PySpark"/>
 </p>
 
 #### 🔬 Visión artificial y PLN
@@ -154,6 +158,21 @@
   <img src="assets/badges/sbert-ff6f00.svg" alt="SBERT"/>
   <img src="assets/badges/voyant-tools-5b8c3e.svg" alt="Voyant Tools"/>
   <img src="assets/badges/antconc-7a3e9d.svg" alt="AntConc"/>
+</p>
+
+#### 🧭 Research & Planning
+
+<p>
+  <img src="assets/badges/chatgpt-10a37f-b22b0c.svg" alt="ChatGPT"/>
+  <img src="assets/badges/gemini-4285f4-850213.svg" alt="Gemini"/>
+</p>
+
+#### 💬 Code Assistants
+
+<p>
+  <img src="assets/badges/claude-code-d97757-c48a75.svg" alt="Claude Code"/>
+  <img src="assets/badges/codex-000000-c78810.svg" alt="Codex"/>
+  <img src="assets/badges/antigravity-3b5998-a7584a.svg" alt="Antigravity"/>
 </p>
 
 > 🔧 Integro modelos de visión por computadora y LLMs locales en sistemas funcionales: detección y segmentación de objetos, extracción de datos estructurados con IA y automatizaciones que toman decisiones a partir de datos en tiempo real.
@@ -169,6 +188,7 @@
   <img src="assets/badges/auth0-eb5424-83b4c9.svg" alt="Auth0"/>
   <img src="assets/badges/keycloak-4d4d4d-1695f8.svg" alt="Keycloak"/>
   <img src="assets/badges/webauthn-fido2-3b5998-828481.svg" alt="WebAuthn / FIDO2"/>
+  <img src="assets/badges/saml-e14615-8b8bbd.svg" alt="SAML"/>
 </p>
 
 #### 🛡️ DevSecOps
@@ -186,6 +206,7 @@
   <img src="assets/badges/nmap-0e83cd-846588.svg" alt="Nmap"/>
   <img src="assets/badges/wireshark-1679a7-e6fd5e.svg" alt="Wireshark"/>
   <img src="assets/badges/burp-suite-ff6633-087ac8.svg" alt="Burp Suite"/>
+  <img src="assets/badges/siem-4b4b4b-53b516.svg" alt="SIEM"/>
 </p>
 
 > 🔧 Desarrollo laboratorios de pentesting con vulnerabilidades intencionales, implemento segundo factor con passkeys FIDO2 e integro escaneo de secretos, infraestructura e imágenes en los pipelines de CI/CD.
